@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Inner Edit | Digital Journaling Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary": "#745c00",
+                        "inverse-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#634e00",
+                        "surface-bright": "#faf9f7",
+                        "primary-container": "#e4e2e1",
+                        "primary-fixed": "#e4e2e1",
+                        "on-secondary": "#f4fce6",
+                        "surface": "#faf9f7",
+                        "primary-dim": "#535353",
+                        "tertiary-fixed-dim": "#e6c047",
+                        "secondary-fixed": "#dde5d1",
+                        "surface-container-low": "#f4f4f1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#565e4e",
+                        "error-container": "#fd795a",
+                        "on-background": "#303331",
+                        "on-tertiary-container": "#584500",
+                        "surface-container-highest": "#e1e3e0",
+                        "primary": "#5f5f5f",
+                        "inverse-surface": "#0d0e0e",
+                        "surface-dim": "#d9dad8",
+                        "secondary-dim": "#4e5646",
+                        "on-secondary-fixed": "#3a4233",
+                        "on-primary-fixed": "#3f3f3f",
+                        "surface-container-high": "#e7e8e6",
+                        "tertiary-dim": "#665100",
+                        "tertiary-container": "#f5ce53",
+                        "on-tertiary": "#fff8ef",
+                        "outline-variant": "#b0b2b0",
+                        "surface-container": "#edeeec",
+                        "secondary": "#5a6251",
+                        "tertiary-fixed": "#f5ce53",
+                        "secondary-fixed-dim": "#cfd7c3",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-tertiary-fixed": "#413200",
+                        "on-surface-variant": "#5d605e",
+                        "on-error-container": "#6e1400",
+                        "surface-tint": "#5f5f5f",
+                        "on-secondary-container": "#4d5444",
+                        "surface-variant": "#e1e3e0",
+                        "inverse-on-surface": "#9d9d9b",
+                        "on-primary": "#fbf8f8",
+                        "error": "#a73b21",
+                        "outline": "#797b79",
+                        "on-primary-container": "#525151",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-error": "#fff7f6",
+                        "on-surface": "#303331",
+                        "error-dim": "#791903",
+                        "secondary-container": "#dde5d1",
+                        "background": "#faf9f7"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            background: rgba(250, 249, 247, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-nav">
+<nav class="flex justify-between items-center px-6 md:px-12 py-6 w-full max-w-[1440px] mx-auto">
+<div class="text-xl font-headline tracking-tighter text-primary dark:text-stone-200">The Inner Edit</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-primary border-b-2 border-primary pb-1 font-medium font-label text-xs tracking-[0.1rem] uppercase transition-colors duration-300" href="#">Collections</a>
+<a class="text-primary/60 font-label text-xs tracking-[0.1rem] uppercase hover:text-tertiary transition-colors duration-300" href="#">Philosophy</a>
+<a class="text-primary/60 font-label text-xs tracking-[0.1rem] uppercase hover:text-tertiary transition-colors duration-300" href="#">Journaling</a>
+<a class="text-primary/60 font-label text-xs tracking-[0.1rem] uppercase hover:text-tertiary transition-colors duration-300" href="#">Archive</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-tertiary transition-colors">shopping_bag</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-tertiary transition-colors">person</span>
+</div>
+</nav>
+</header>
+<main class="pt-24 md:pt-32">
+<!-- Hero Section -->
+<section class="max-w-[1440px] mx-auto px-6 md:px-24 mb-32">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+<!-- Product Visuals -->
+<div class="lg:col-span-7 space-y-8">
+<div class="bg-surface-container-low aspect-[4/5] flex items-center justify-center relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Digital journal displayed on a sleek minimalist tablet mockup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgo5LHKXwnz4BwyZflK1YYmA5FG0TMKYlrUhKia7jg96kM-FGtrOhwQVzldYucH2ev3lSuxnUgCJYDkc41dKcpg5WzhQJBl9uWZyVAVL2KOPUBP9LLe7h_V4RRuTgzvK49U_LRIK_0UCF0-1GXJH5erO6KhO1ZM-3BjTMMlprMZOGBlmkwKHsy5v94Jc1bmX76Kn8ZxLDsFxxI21GKegRit5SVPF1UHu-cdxfTgaNkwNzNUJmM3eISUpYP8nZy7HQ_qqtyuO7Sg8g"/>
+<div class="absolute bottom-8 left-8 flex gap-3">
+<span class="bg-white/90 px-4 py-2 font-label text-[10px] uppercase tracking-widest text-primary shadow-sm">Digital Download</span>
+<span class="bg-white/90 px-4 py-2 font-label text-[10px] uppercase tracking-widest text-primary shadow-sm">Interactive PDF</span>
+</div>
+</div>
+</div>
+<!-- Product Info -->
+<div class="lg:col-span-5 pt-4">
+<nav class="flex gap-2 mb-8 font-label text-[10px] uppercase tracking-widest text-outline">
+<a class="hover:text-primary" href="#">Shop</a>
+<span>/</span>
+<a class="hover:text-primary" href="#">Digital Journals</a>
+</nav>
+<h1 class="text-4xl md:text-5xl font-headline leading-tight tracking-tight mb-4 text-on-surface">The Inner Edit: Digital Sanctuary</h1>
+<div class="flex items-center gap-4 mb-8">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label text-xs tracking-wider text-outline">150+ Verified Reviews</span>
+</div>
+<div class="text-2xl md:text-3xl font-headline text-primary mb-10">$32.00</div>
+<p class="text-on-surface-variant leading-relaxed mb-12 max-w-md">
+                        A curated digital experience designed for deep introspection. More than a template, this is a guided 21-day architectural journey for the mind, optimized for GoodNotes and Notability.
+                    </p>
+<div class="space-y-4 mb-12">
+<button class="w-full bg-primary text-on-primary py-5 font-label text-xs uppercase tracking-[0.2rem] hover:bg-primary-dim transition-colors active:scale-[0.98] duration-200">
+                            Add to Sanctuary
+                        </button>
+<button class="w-full border border-outline-variant/30 text-primary py-5 font-label text-xs uppercase tracking-[0.2rem] hover:bg-surface-container-low transition-colors duration-200">
+                            Save for Later
+                        </button>
+</div>
+<div class="border-t border-outline-variant/15 pt-8 space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">cloud_download</span>
+<div>
+<h4 class="font-label text-[11px] uppercase tracking-widest text-on-surface font-bold">Instant Access</h4>
+<p class="text-xs text-on-surface-variant">Available immediately after purchase.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">devices</span>
+<div>
+<h4 class="font-label text-[11px] uppercase tracking-widest text-on-surface font-bold">Cross-Platform</h4>
+<p class="text-xs text-on-surface-variant">Compatible with iPad, Tablet, and Desktop.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Anatomy Section -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-[1440px] mx-auto px-6 md:px-24">
+<div class="mb-20 text-center md:text-left">
+<h2 class="text-xs font-label uppercase tracking-[0.3rem] text-secondary mb-4">The Blueprint</h2>
+<h3 class="text-3xl md:text-5xl font-headline tracking-tight text-on-surface">The Anatomy of Reflection</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="space-y-6">
+<div class="w-12 h-12 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">calendar_today</span>
+</div>
+<h4 class="text-xl font-headline">21-Day Program</h4>
+<p class="text-on-surface-variant leading-relaxed">A structured syllabus of self-inquiry designed to build a sustainable ritual of awareness, progressing from surface-level thoughts to deep values.</p>
+</div>
+<div class="space-y-6">
+<div class="w-12 h-12 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">layers</span>
+</div>
+<h4 class="text-xl font-headline">Interactive PDF</h4>
+<p class="text-on-surface-variant leading-relaxed">Fully hyperlinked navigation for effortless transitions between morning rituals, evening reflections, and weekly audits.</p>
+</div>
+<div class="space-y-6">
+<div class="w-12 h-12 bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">edit_note</span>
+</div>
+<h4 class="text-xl font-headline">Awareness Tasks</h4>
+<p class="text-on-surface-variant leading-relaxed">Proprietary prompts developed to bypass cognitive filters, encouraging authentic expression rather than curated answers.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial/Philosophy Section -->
+<section class="max-w-[1440px] mx-auto px-6 md:px-24 py-32 overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="bg-surface-container-highest aspect-[3/4] max-w-[450px] mx-auto lg:ml-0 relative z-10">
+<img class="w-full h-full object-cover" data-alt="Minimalist desk setup with a journal and a glass of water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl2RySSha83fvUDyLDMoV96FFrdJPsx_jHziCXRCOSIjYNZhlMydCm72hhd69UjoxUTY0rh0ec9tVU2DOBgGMdNw0tVorK4cFGbOjsIq8ODRADP7kL4pQHcx4z24nj7ZKAR8RY4R0sCOzXxZU0eiHmfKgJduZP3CzuyT07aR2D3bTPE2ZTYL0H8aLbeOQot4v6VFyq2fc6lSkgmhnRc_4uK_rOSyBpz7VKMUGliMa2aV8QcQb_mRQcB6XB1bhKYM1wu0oNJVBPoZo"/>
+</div>
+<div class="absolute -bottom-10 -right-10 w-full h-full bg-surface-container-low -z-10 hidden md:block"></div>
+</div>
+<div class="space-y-8">
+<h2 class="text-4xl md:text-6xl font-headline leading-tight">Quiet the noise. <br/><span class="italic">Listen to the space between.</span></h2>
+<p class="text-on-surface-variant leading-relaxed text-lg max-w-lg">
+                        Our philosophy is rooted in the belief that clarity isn't something you find—it's something you edit for. By removing the digital clutter and focusing on the tactile rhythm of writing, we create a sanctuary for the modern mind.
+                    </p>
+<div class="pt-8">
+<a class="inline-block font-label text-xs uppercase tracking-widest text-primary border-b border-primary pb-2 hover:text-tertiary hover:border-tertiary transition-all" href="#">Read The Journal Manifesto</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Specifications -->
+<section class="max-w-[1440px] mx-auto px-6 md:px-24 py-32 border-t border-outline-variant/15">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20">
+<div>
+<h3 class="font-label text-xs uppercase tracking-[0.2rem] mb-12 text-secondary">Technical Specifications</h3>
+<ul class="space-y-6">
+<li class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-[11px] uppercase text-outline">File Type</span>
+<span class="font-body text-sm text-on-surface">Interactive High-Res PDF</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-[11px] uppercase text-outline">Page Count</span>
+<span class="font-body text-sm text-on-surface">184 Guided Pages</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-[11px] uppercase text-outline">Compatibility</span>
+<span class="font-body text-sm text-on-surface">GoodNotes, Notability, Xodo</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/10 pb-4">
+<span class="font-label text-[11px] uppercase text-outline">Included Files</span>
+<span class="font-body text-sm text-on-surface">Main Journal, User Guide, Sticker Pack (PNG)</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface-container-low p-12 flex flex-col justify-center">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-6">eco</span>
+<h4 class="text-2xl font-headline mb-4">A Sustainable Choice</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Choosing a digital journal eliminates physical waste and shipping emissions while providing the same therapeutic benefits as traditional paper.
+                    </p>
+<div class="text-[10px] font-label uppercase tracking-widest text-tertiary">Ethically Curated</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-white py-32">
+<div class="max-w-[1440px] mx-auto px-6 md:px-24">
+<div class="mb-20 text-center">
+<h2 class="text-xs font-label uppercase tracking-[0.3rem] text-secondary mb-4">Community Reflections</h2>
+<h3 class="text-3xl font-headline">Shared Silence</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-10 bg-surface-container-low flex flex-col justify-between aspect-square">
+<p class="text-on-surface italic font-headline text-lg leading-relaxed">"This has transformed my mornings from a rushed habit into a sacred appointment with myself."</p>
+<div class="mt-8">
+<p class="font-label text-[10px] uppercase tracking-widest font-bold">Elena R.</p>
+<p class="text-outline text-[10px] uppercase tracking-widest">Architect</p>
+</div>
+</div>
+<div class="p-10 bg-primary text-on-primary flex flex-col justify-between aspect-square md:scale-110 relative z-10 shadow-2xl shadow-on-surface/5">
+<p class="italic font-headline text-lg leading-relaxed">"The layout is so intentional. It doesn't scream for your attention; it invites your presence."</p>
+<div class="mt-8 text-on-primary/80">
+<p class="font-label text-[10px] uppercase tracking-widest font-bold">Marcus T.</p>
+<p class="text-on-primary/60 text-[10px] uppercase tracking-widest">Creative Director</p>
+</div>
+</div>
+<div class="p-10 bg-surface-container-low flex flex-col justify-between aspect-square">
+<p class="text-on-surface italic font-headline text-lg leading-relaxed">"The most beautiful digital interface I've used. It feels like paper for the soul."</p>
+<div class="mt-8">
+<p class="font-label text-[10px] uppercase tracking-widest font-bold">Sarah L.</p>
+<p class="text-outline text-[10px] uppercase tracking-widest">Yoga Instructor</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-on-background/15">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-20 px-6 md:px-24 py-20 w-full max-w-[1440px] mx-auto">
+<div class="md:col-span-1">
+<div class="text-lg font-headline italic text-primary mb-6">The Inner Edit</div>
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-xs">
+                    Curating space for the modern mind. A sanctuary for thought, reflection, and intentional living.
+                </p>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-label text-[10px] uppercase tracking-[0.2rem] text-primary mb-8">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Collections</a></li>
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Philosophy</a></li>
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">The Journal</a></li>
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Affiliates</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-label text-[10px] uppercase tracking-[0.2rem] text-primary mb-8">Support</h4>
+<ul class="space-y-4">
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Terms of Service</a></li>
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-primary/70 text-sm hover:text-secondary underline-offset-4 hover:underline transition-all" href="#">Wholesale</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-label text-[10px] uppercase tracking-[0.2rem] text-primary mb-8">Newsletter</h4>
+<p class="text-xs text-on-surface-variant mb-6">Receive occasional notes on living with intent.</p>
+<form class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant/30 py-2 text-sm focus:border-primary focus:ring-0 outline-none transition-colors" placeholder="Email Address" type="email"/>
+<button class="absolute right-0 bottom-2 text-primary hover:text-secondary transition-colors" type="submit">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-6 md:px-24 pb-12">
+<p class="text-[10px] font-label uppercase tracking-widest text-outline">© 2024 The Inner Edit. A Sanctuary for Thought.</p>
+</div>
+</footer>
+</body></html>
